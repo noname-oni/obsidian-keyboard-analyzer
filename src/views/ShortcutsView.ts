@@ -63,6 +63,7 @@ export default class ShortcutsView extends ItemView {
     const { contentEl } = this
 
     contentEl.empty()
+    contentEl.classList.add('keyboard-analyzer-root')
     contentEl.setAttribute('id', 'KB-view')
     contentEl.style.padding = '0'
     contentEl.style.overflowX = 'hidden'

@@ -864,7 +864,7 @@
 
 {#if mounted}
   <div
-    class="qv"
+    class="qv keyboard-analyzer-root"
     class:is-above={placeAbove}
     style="position: fixed; top:{coords.top}px; left:{coords.left}px; width:{coords.width}px; height:{Math.min(
       coords.height,

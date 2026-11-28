@@ -1,9 +1,17 @@
-import extractorSvelte from "@unocss/extractor-svelte";
-import presetUno from "@unocss/preset-uno";
+import extractorSvelte from '@unocss/extractor-svelte'
+import presetUno from '@unocss/preset-uno'
 
-// Avoid importing from the root `unocss` package to prevent
-// unnecessary transitive imports (e.g., preset-icons) at build time.
+const scope = ':where(.keyboard-analyzer-root)'
+
+// Obsidian shares a document with other plugins. Keep both utility rules and
+// the separately generated preflight variables inside the Analyzer's UI.
 export default {
-	presets: [presetUno()],
-	extractors: [extractorSvelte()],
-} as const;
+  presets: [presetUno({ important: scope })],
+  extractors: [extractorSvelte()],
+  theme: {
+    preflightRoot: [
+      `${scope}, ${scope} *, ${scope}::before, ${scope} *::before, ${scope}::after, ${scope} *::after`,
+      `${scope}::backdrop, ${scope} *::backdrop`,
+    ],
+  },
+} as const
