@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [0.4.2](https://github.com/noname-oni/obsidian-keyboard-analyzer/compare/0.4.1...0.4.2) (2026-11-28)
+
+- Scope Keyboard Analyzer styles to the full view and Quick View so they no longer override Excalidraw’s canvas positioning. See [#36](https://github.com/noname-oni/obsidian-keyboard-analyzer/issues/36).
+
 ### [0.4.1](https://github.com/cogscides/obsidian-keyboard-analyzer/compare/0.3.0...0.4.1) (2025-09-09)
 
 Highlights

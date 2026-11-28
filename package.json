@@ -1,6 +1,6 @@
 {
   "name": "obsidian-keyboard-analyzer",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "description": "Analyse your keyboard shortcuts",
   "main": "main.js",
   "type": "module",

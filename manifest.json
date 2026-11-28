@@ -1,10 +1,10 @@
 {
   "author": "cogscides",
-  "minAppVersion": "0.12.10",
+  "minAppVersion": "1.6.3",
   "name": "Keyboard Analyzer",
   "description": "See and analyze your keyboard hotkeys and shortcuts",
   "id": "keyboard-analyzer",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "isDesktopOnly": false,
   "authorUrl": "https://github.com/cogscides",
   "fundingUrl": {
